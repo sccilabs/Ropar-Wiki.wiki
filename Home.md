@@ -1,5 +1,6 @@
-Welcome to the Ropar-Wiki wiki!
+Welcome to the Ropar-Wiki Project!
 
+# **Task_1 MediaWiki Installation**
 Installed MediaWiki on Windows using following steps:
 1. Downloaded MediaWiki 1.31.1 archive and XAMPP 
 2. Installed XAMPP and configured and started Apache and MySQL server
