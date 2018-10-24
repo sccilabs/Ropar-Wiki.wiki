@@ -1,4 +1,4 @@
-# Welcome to the Ropar-Wiki Project!
+# Welcome to the RoparWiki Project!
 
 ### Task_1: "MediaWiki Installation"
 Installed MediaWiki on Windows using following steps:
